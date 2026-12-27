@@ -18,9 +18,10 @@ I care about what happens after a system ships: whether people can use it, engin
 
 | Project | What it's useful for |
 | --- | --- |
-| **[Python Template Snippets](https://github.com/EndlessTrax/python-template-snippets)** | Reduce repetitive Jinja2 and Django template typing with tab-completion snippets for VS Code. [Install from the Marketplace](https://marketplace.visualstudio.com/items?itemName=RickyWhite.python-template-snippets). |
-| **[PyAnchor](https://github.com/EndlessTrax/pyanchor)** | Check links across a page or sitemap from the command line, export results to CSV, or integrate link checking into Python tooling. |
 | **[PGN to SQLite](https://github.com/EndlessTrax/pgn-to-sqlite)** | Bring chess games from Chess.com, Lichess, or local PGN files into SQLite for querying and analysis. |
+| **[Python Template Snippets](https://github.com/EndlessTrax/python-template-snippets)** | Reduce repetitive Jinja2 and Django template typing with tab-completion snippets for VS Code. [Install from the Marketplace](https://marketplace.visualstudio.com/items?itemName=RickyWhite.python-template-snippets). |
+| **[kura](https://github.com/EndlessTrax/kura)** | Back up macOS dotfiles, developer configs, and local app settings declaratively in Go using APFS copy-on-write—no symlink farms required. [Install via Homebrew](https://github.com/EndlessTrax/homebrew-tap). |
+| **[One Monokai Terminal](https://github.com/EndlessTrax/one-monokai-terminal)** | Bring the One Monokai color palette to stock macOS `Terminal.app` and native `zsh` with exact sRGB colors and zero external prompt dependencies. |
 
 ## Where I go deep
 
@@ -28,7 +29,7 @@ I care about what happens after a system ships: whether people can use it, engin
 IAM · PAM · OAuth / OpenID Connect · SAML · FIDO2 / WebAuthn · Passkeys · Zero Trust
 
 **Engineering & delivery**  
-Python · Go · PowerShell · AWS / Azure · Docker · Terraform · GitHub Actions
+Python · Go · PowerShell · Docker · CI/CD · CLI Tooling · Integrations & MCP · AI-Assisted Engineering
 
 My engineering defaults: review changes, automate validation, keep dependencies deliberate, and maintain documentation alongside the code. I value clear technical decisions and helping engineers grow.
 
@@ -41,4 +42,4 @@ Before software and cybersecurity, I was an ICU nurse and team lead in the UK's 
 **Working on identity security, developer tooling, or engineering leadership?**  
 [Let's connect on LinkedIn](https://www.linkedin.com/in/rickywhite/).
 
-<!-- profile-content-reviewed: 2026-09-07 -->
+<!-- profile-content-reviewed: 2026-12-27 -->
